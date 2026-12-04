@@ -1,5 +1,5 @@
 package in.hitoktih.api.demo.models;
-
+//this is menu starter item
 public class MenuItem {
 
     private Long id;
